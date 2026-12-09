@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conectando…</title>
+<style>body{margin:0;display:grid;place-items:center;min-height:100vh;font:17px/1.5 system-ui,sans-serif;background:#111114;color:#ececf0;text-align:center;padding:20px}</style>
+</head>
+<body>
+<p id="m">Conectando con tu ordenador…</p>
+<script>
+// Reenvía la respuesta de TikTok (code/state) al script local que espera en el puerto 8766.
+if (location.search) location.replace("http://localhost:8766/callback/" + location.search);
+else document.getElementById("m").textContent = "Esta página solo se usa al conectar la cuenta.";
+</script>
+</body>
+</html>
